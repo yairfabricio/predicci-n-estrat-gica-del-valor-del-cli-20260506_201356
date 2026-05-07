@@ -1,0 +1,19 @@
+¿Inviertes lo mismo en todos tus clientes? Identificar a los más valiosos a largo plazo es clave para una estrategia de marketing y fidelización rentable.
+
+Para abordar este desafío, desarrollé un modelo de Predicción Estratégica del Valor del Cliente (CLV) que estima la rentabilidad total de cada suscriptor. El objetivo es claro: dejar de lado las intuiciones y empezar a tomar decisiones basadas en el potencial de ingresos de cada individuo.
+
+El modelo permite a los equipos de negocio:
+
+🎯 Segmentar la cartera de clientes para personalizar las campañas y aumentar la retención.
+📈 Priorizar y optimizar la inversión en marketing, enfocando los recursos en los segmentos de mayor potencial.
+🔍 Entender qué características definen a los clientes más valiosos y replicar ese éxito.
+
+Este análisis se realizó utilizando el conjunto de datos de "Insurance Charges" disponible públicamente.
+Fuente de datos 📊: https://www.kaggle.com/datasets/mirichoi0218/insurance
+
+He subido el código completo y el Jupyter Notebook con todo el proceso, desde la limpieza de datos hasta el modelado y la evaluación, a mi repositorio de GitHub.
+Repositorio 💻: https://github.com/yairfabricio/predicci-n-estrat-gica-del-valor-del-cli-20260506_201356
+
+Te invito a revisar las visualizaciones adjuntas para ver algunos hallazgos clave y a explorar el proyecto a fondo en el repositorio. ¡Todo feedback es bienvenido!
+
+#DataScience #MachineLearning #CLV #CustomerLifetimeValue #MarketingAnalytics #PredictiveModeling #Python #DataAnalysis #BusinessIntelligence
