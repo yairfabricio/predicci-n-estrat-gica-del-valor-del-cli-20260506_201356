@@ -1,0 +1,1 @@
+Predicción Estratégica del Valor del Cliente (CLV): Modelo para estimar la rentabilidad total de cada suscriptor, permitiendo optimizar las inversiones en marketing y fidelización sobre los clientes de mayor potencial.

@@ -1,0 +1,26 @@
+
+======================================================
+REPORTE DE RENDIMIENTO DEL MODELO DE PREDICCIÓN DE CLV
+======================================================
+
+Modelo Utilizado: Gradient Boosting Regressor
+
+Este reporte resume la capacidad del modelo para predecir los costes de seguro ('charges') en un conjunto de datos de prueba no vistos durante el entrenamiento.
+
+Métricas Clave:
+----------------
+
+1. Coeficiente de Determinación (R²): 0.8769
+   - Interpretación: El modelo es capaz de explicar aproximadamente el 87.69% de la variabilidad en los costes del seguro. Este es un indicador muy fuerte de su poder predictivo.
+
+2. Error Absoluto Medio (MAE): $2481.99
+   - Interpretación: En promedio, las predicciones del modelo se desvían del coste real en $2481.99.
+
+3. Raíz del Error Cuadrático Medio (RMSE): $4371.72
+   - Interpretación: Similar al MAE, pero penaliza más los errores grandes. Este valor nos da una idea robusta de la magnitud del error de predicción.
+
+Conclusión del Análisis Visual:
+-------------------------------
+- El gráfico de 'Importancia de Características' revela que ser fumador (`smoker_yes`), el IMC (`bmi`) y la edad (`age`) son los factores más determinantes en el coste del seguro.
+- El modelo muestra un buen rendimiento general, aunque tiende a subestimar los costes más extremadamente altos, un comportamiento común en este tipo de problemas.
+
